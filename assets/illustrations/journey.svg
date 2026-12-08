@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="Journey: 2018 started computer engineering, 2021 B.Tech and BBA, 2022 internship and freelancing, 2023 co-founded Ecourge Innovations, 2024 software engineer at 3Waysource, 2026 building AI products">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#241019"/>
+      <stop offset="60%" stop-color="#3a1426"/>
+      <stop offset="100%" stop-color="#5a1f2f"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b1d3a"/>
+      <stop offset="55%" stop-color="#c8553d"/>
+      <stop offset="100%" stop-color="#f7b267"/>
+    </linearGradient>
+    <path id="route" d="M70 290 C180 290,180 150,290 150 S400 290,510 290 S620 150,730 150 S840 290,950 290 S1060 150,1150 150"/>
+    <style>
+      .t { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+      .yr { font-size: 26px; font-weight: 800; fill: #f7b267; }
+      .h { font-size: 16px; font-weight: 700; fill: #fff4e6; }
+      .s { font-size: 13.5px; fill: #f3d9c0; fill-opacity: .75; }
+      .lane { stroke-dasharray: 14 14; animation: move 1.2s linear infinite; }
+      @keyframes move { to { stroke-dashoffset: -28 } }
+      .ring { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-out infinite; }
+      @keyframes pulse { 0% { transform: scale(.6); opacity: .8 } 100% { transform: scale(1.9); opacity: 0 } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="430" rx="22" fill="url(#bg)"/>
+  <g fill="#fff4e6" opacity=".05">
+    <polygon points="0,0 300,0 90,170"/>
+    <polygon points="1200,430 900,430 1200,230"/>
+  </g>
+
+  <!-- road -->
+  <use href="#route" fill="none" stroke="url(#road)" stroke-width="30" stroke-linecap="round"/>
+  <use class="lane" href="#route" fill="none" stroke="#fff4e6" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- milestones -->
+  <g>
+    <g transform="translate(70 290)"><circle class="ring" r="20" fill="#f7b267"/><circle r="14" fill="#fff4e6" stroke="#c8553d" stroke-width="5"/></g>
+    <g transform="translate(290 150)"><circle class="ring" r="20" fill="#f7b267" style="animation-delay:.4s"/><circle r="14" fill="#fff4e6" stroke="#c8553d" stroke-width="5"/></g>
+    <g transform="translate(510 290)"><circle class="ring" r="20" fill="#f7b267" style="animation-delay:.8s"/><circle r="14" fill="#fff4e6" stroke="#c8553d" stroke-width="5"/></g>
+    <g transform="translate(730 150)"><circle class="ring" r="20" fill="#f7b267" style="animation-delay:1.2s"/><circle r="14" fill="#fff4e6" stroke="#c8553d" stroke-width="5"/></g>
+    <g transform="translate(950 290)"><circle class="ring" r="20" fill="#f7b267" style="animation-delay:1.6s"/><circle r="14" fill="#fff4e6" stroke="#c8553d" stroke-width="5"/></g>
+    <g transform="translate(1150 150)"><circle class="ring" r="24" fill="#f7b267" style="animation-delay:2s"/><circle r="17" fill="#f7b267" stroke="#fff4e6" stroke-width="5"/></g>
+  </g>
+
+  <!-- traveller -->
+  <g>
+    <circle r="9" fill="#7bd389" stroke="#fff4e6" stroke-width="3">
+      <animateMotion dur="9s" repeatCount="indefinite" rotate="auto"><mpath href="#route"/></animateMotion>
+    </circle>
+  </g>
+
+  <!-- labels: bottom row -->
+  <g class="t">
+    <text x="40" y="340" class="yr">2018</text>
+    <text x="40" y="364" class="h">Hello, World</text>
+    <text x="40" y="384" class="s">Computer Engineering</text>
+    <text x="40" y="402" class="s">@ GTU, Ahmedabad</text>
+
+    <text x="510" y="340" class="yr" text-anchor="middle">2022</text>
+    <text x="510" y="364" class="h" text-anchor="middle">First paycheck in code</text>
+    <text x="510" y="384" class="s" text-anchor="middle">Intern @ Tuvoc Technologies</text>
+    <text x="510" y="402" class="s" text-anchor="middle">+ freelancing for global clients</text>
+
+    <text x="950" y="340" class="yr" text-anchor="middle">2024</text>
+    <text x="950" y="364" class="h" text-anchor="middle">Leading deliveries</text>
+    <text x="950" y="384" class="s" text-anchor="middle">Software Engineer @ 3Waysource</text>
+    <text x="950" y="402" class="s" text-anchor="middle">4+ client projects shipped</text>
+  </g>
+
+  <!-- labels: top row -->
+  <g class="t">
+    <text x="290" y="50" class="yr" text-anchor="middle">2021</text>
+    <text x="290" y="74" class="h" text-anchor="middle">Two degrees at once</text>
+    <text x="290" y="94" class="s" text-anchor="middle">B.Tech CS @ CHARUSAT</text>
+    <text x="290" y="112" class="s" text-anchor="middle">BBA @ Amity University</text>
+
+    <text x="730" y="50" class="yr" text-anchor="middle">2023</text>
+    <text x="730" y="74" class="h" text-anchor="middle">Became a founder</text>
+    <text x="730" y="94" class="s" text-anchor="middle">Co-founded Ecourge Innovations</text>
+    <text x="730" y="112" class="s" text-anchor="middle">Shopify work @ InfiRaise</text>
+
+    <text x="1170" y="50" class="yr" text-anchor="end">2026</text>
+    <text x="1170" y="74" class="h" text-anchor="end">Building with AI</text>
+    <text x="1170" y="94" class="s" text-anchor="end">ListingPilot AI · PortfoliOS</text>
+    <text x="1170" y="112" class="s" text-anchor="end">38 articles on the blog</text>
+  </g>
+</svg>

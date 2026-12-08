@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-label="Terminal: whoami — Kaushal Patel, co-founder of Ecourge Innovations">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#241019"/>
+      <stop offset="100%" stop-color="#120810"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c8553d"/>
+      <stop offset="100%" stop-color="#f7b267"/>
+    </linearGradient>
+    <style>
+      text { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 17px; }
+      .p { fill: #7bd389; } .cmd { fill: #fff4e6; } .out { fill: #f3d9c0; fill-opacity: .82; } .hl { fill: #f7b267; } .k { fill: #e07a5f; }
+      .ttl { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; font-size: 14px; fill: #fff4e6; fill-opacity: .6; }
+      .l { animation: show .01s linear both; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes show { from { opacity: 0 } to { opacity: 1 } }
+      @keyframes blink { 50% { opacity: 0 } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="418" rx="16" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+  <path d="M1 44 H899" stroke="#fff4e6" stroke-opacity=".1"/>
+  <circle cx="28" cy="23" r="7" fill="#ff6b6b"/>
+  <circle cx="50" cy="23" r="7" fill="#f7b267"/>
+  <circle cx="72" cy="23" r="7" fill="#7bd389"/>
+  <text class="ttl" x="450" y="28" text-anchor="middle">kaushal@surat: ~ — zsh</text>
+
+  <!-- Each command types itself out via a growing clip; its output then appears. -->
+  <clipPath id="c1"><rect x="30" y="64" height="26" width="0"><animate attributeName="width" from="0" to="300" begin=".3s" dur=".8s" fill="freeze"/></rect></clipPath>
+  <clipPath id="c2"><rect x="30" y="134" height="26" width="0"><animate attributeName="width" from="0" to="300" begin="2s" dur=".9s" fill="freeze"/></rect></clipPath>
+  <clipPath id="c3"><rect x="30" y="204" height="26" width="0"><animate attributeName="width" from="0" to="300" begin="3.8s" dur=".9s" fill="freeze"/></rect></clipPath>
+  <clipPath id="c4"><rect x="30" y="274" height="26" width="0"><animate attributeName="width" from="0" to="300" begin="5.6s" dur=".9s" fill="freeze"/></rect></clipPath>
+
+  <g clip-path="url(#c1)"><text x="32" y="83"><tspan class="p">➜ ~</tspan><tspan class="cmd"> whoami</tspan></text></g>
+  <text class="l out" style="animation-delay:1.3s" x="32" y="112">Kaushal Patel — <tspan class="hl">co-founder @ Ecourge Innovations</tspan> · B.Tech CS + BBA</text>
+
+  <g clip-path="url(#c2)"><text x="32" y="153"><tspan class="p">➜ ~</tspan><tspan class="cmd"> cat focus.txt</tspan></text></g>
+  <text class="l out" style="animation-delay:3.1s" x="32" y="182"><tspan class="k">backend</tspan> architecture · <tspan class="k">e-commerce</tspan> platforms · <tspan class="k">data &amp; AI</tspan> integration</text>
+
+  <g clip-path="url(#c3)"><text x="32" y="223"><tspan class="p">➜ ~</tspan><tspan class="cmd"> uptime</tspan></text></g>
+  <text class="l out" style="animation-delay:4.9s" x="32" y="252">shipping since <tspan class="hl">2022</tspan> · <tspan class="hl">10+</tspan> projects delivered · <tspan class="hl">4</tspan> certifications</text>
+
+  <g clip-path="url(#c4)"><text x="32" y="293"><tspan class="p">➜ ~</tspan><tspan class="cmd"> echo $MOTTO</tspan></text></g>
+  <text class="l out" style="animation-delay:6.7s" x="32" y="322">"An engineer's discipline, an owner's focus on results."</text>
+
+  <g class="l" style="animation-delay:7.4s">
+    <text x="32" y="372"><tspan class="p">➜ ~</tspan></text>
+    <rect class="cursor" x="74" y="357" width="10" height="20" fill="#f7b267"/>
+  </g>
+</svg>

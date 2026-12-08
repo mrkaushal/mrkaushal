@@ -1,0 +1,22 @@
+# Pulls the latest posts from kaushalpatel.com's RSS feed into the README.
+name: Latest Blog Posts
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://kaushalpatel.com/feed/"
+          max_post_count: 5
+          commit_message: "Update latest blog posts"

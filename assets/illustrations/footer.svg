@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Thanks for scrolling this far. Let's build something together.">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c0a14"/>
+      <stop offset="55%" stop-color="#6b1d3a"/>
+      <stop offset="100%" stop-color="#c8553d"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe0b2"/>
+      <stop offset="100%" stop-color="#f7b267"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1200" height="240" rx="22"/></clipPath>
+    <style>
+      .t { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+      .sun { animation: set 7s ease-in-out infinite alternate; }
+      @keyframes set { from { transform: translateY(0) } to { transform: translateY(18px) } }
+      .win { animation: lit 2.6s steps(1) infinite; }
+      .w2 { animation-delay: .7s } .w3 { animation-delay: 1.5s } .w4 { animation-delay: 2s }
+      @keyframes lit { 0%,100% { opacity: 1 } 50% { opacity: .2 } }
+      .wave { animation: drift 8s linear infinite; }
+      @keyframes drift { to { transform: translateX(-300px) } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="240" fill="url(#sky)"/>
+    <g class="sun"><circle cx="600" cy="178" r="64" fill="url(#sun)" opacity=".95"/></g>
+
+    <!-- skyline -->
+    <g fill="#2a0d1b">
+      <path d="M0 240 V170 H60 V140 H100 V180 H150 V120 H200 V175 H250 V150 H300 V185 H360 V130 H390 V110 H420 V130 H450 V190 H520 V160 H560 V200 H640 V160 H690 V190 H760 V125 H800 V95 H830 V125 H860 V180 H920 V145 H970 V175 H1030 V115 H1080 V170 H1140 V150 H1200 V240 Z"/>
+    </g>
+    <g fill="#f7b267">
+      <rect class="win" x="165" y="135" width="8" height="10"/>
+      <rect class="win w2" x="178" y="155" width="8" height="10"/>
+      <rect class="win w3" x="400" y="125" width="8" height="10"/>
+      <rect class="win w4" x="808" y="110" width="8" height="10"/>
+      <rect class="win" x="812" y="140" width="8" height="10"/>
+      <rect class="win w2" x="1045" y="130" width="8" height="10"/>
+      <rect class="win w3" x="1058" y="150" width="8" height="10"/>
+      <rect class="win w4" x="935" y="160" width="8" height="10"/>
+    </g>
+
+    <!-- river (Tapi) -->
+    <g class="wave" fill="#fff4e6" fill-opacity=".12">
+      <path d="M0 222 q75 -12 150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 V240 H0 Z"/>
+    </g>
+
+    <text class="t" x="600" y="56" text-anchor="middle" fill="#fff4e6" font-size="28" font-weight="800">Thanks for scrolling this far.</text>
+    <text class="t" x="600" y="88" text-anchor="middle" fill="#f3d9c0" font-size="17">Got an idea, a product or a partnership in mind? Let's build it.</text>
+  </g>
+</svg>
