@@ -163,11 +163,11 @@ I'm the co-founder of **[Ecourge Innovations](https://ecourge.com)**, an IT cons
 ## ✍️ &nbsp;Fresh From the Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [What Is Retrieval-Augmented Generation (RAG)?](https://kaushalpatel.com/what-is-retrieval-augmented-generation-rag/)
+- [Machine Learning vs Deep Learning vs Generative AI](https://kaushalpatel.com/machine-learning-vs-deep-learning-vs-generative-ai/)
+- [What Is Retrieval-Augmented Generation &lpar;RAG&rpar;?](https://kaushalpatel.com/what-is-retrieval-augmented-generation-rag/)
 - [How to Build a Private AI Assistant Using Local LLMs](https://kaushalpatel.com/how-to-build-a-private-ai-assistant-using-local-llms/)
-- [What Is Model Context Protocol (MCP) and How Does It Work?](https://kaushalpatel.com/what-is-model-context-protocol-mcp/)
-- [AI Agents vs AI Chatbots: What's the Difference?](https://kaushalpatel.com/ai-agents-vs-ai-chatbots/)
-- [Prompt Engineering: The Complete Beginner's Guide](https://kaushalpatel.com/prompt-engineering-complete-beginners-guide/)
+- [What Is Model Context Protocol &lpar;MCP&rpar; and How Does It Work?](https://kaushalpatel.com/what-is-model-context-protocol-mcp/)
+- [AI Agents vs AI Chatbots: What’s the Difference?](https://kaushalpatel.com/ai-agents-vs-ai-chatbots/)
 <!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://kaushalpatel.com/blog/">Read all posts →</a></p>
